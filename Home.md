@@ -1,4 +1,4 @@
-### Bom Vindo ao Wiki do HeyFoodApp!
+### Bem Vindo ao Wiki do HeyFoodApp!
 
 Entrega - 14/06/2019
 
