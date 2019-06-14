@@ -1,4 +1,6 @@
-Welcome to the HeyFoodApp wiki!
+### Bom Vindo ao Wiki do HeyFoodApp!
 
-Visualizar Banco de Dados
-https://github.com/amitshekhariitbhu/Android-Debug-Database
+Entrega - 14/06/2019
+
+- [Vídeo com apresentação da semana.](https://drive.google.com/file/d/1MlfR35wMhHuTatsgJmzHZzIIvD8Wkl6o/view)
+- [Análise estática do grupo MediControl](https://docs.google.com/presentation/d/1XaBabuZMrO-s2IJozMThubmS3fTQw0mQP7qkyvTsx8A/edit?usp=sharing)
